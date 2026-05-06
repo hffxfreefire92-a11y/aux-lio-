@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>@_THXZZZZ_ AUXÍLIO</title>
+    <style>
+        :root { --primary: #FF1F5A; --bg: #000; --card: #0a0a0a; }
+        body { background: var(--bg); color: white; font-family: -apple-system, sans-serif; margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
+        
+        /* TELA DE LOGIN */
+        #login-screen { text-align: center; width: 85%; max-width: 350px; }
+        .logo-login { color: var(--primary); font-weight: bold; margin-bottom: 25px; font-size: 1.4rem; letter-spacing: 2px; }
+        input { width: 100%; padding: 18px; background: #151515; border: 1px solid #333; border-radius: 12px; color: white; text-align: center; margin-bottom: 15px; font-weight: bold; box-sizing: border-box; }
+        .btn-entrar { width: 100%; padding: 18px; background: var(--primary); border: none; border-radius: 12px; color: white; font-weight: bold; text-transform: uppercase; box-shadow: 0 4px 15px rgba(255, 31, 90, 0.3); }
+
+        /* MENU PRINCIPAL */
+        #menu-screen { display: none; width: 92%; max-width: 380px; height: 500px; background: var(--card); border: 1px solid var(--primary); border-radius: 25px; box-shadow: 0 0 25px rgba(255, 31, 90, 0.2); position: relative; overflow: hidden; }
+        .sidebar { width: 65px; background: #050505; height: 100%; float: left; display: flex; flex-direction: column; align-items: center; padding-top: 20px; border-right: 1px solid #1a1a1a; }
+        .tab-icon { width: 45px; height: 45px; margin-bottom: 15px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 20px; color: #555; transition: 0.3s; cursor: pointer; }
+        .tab-icon.active { background: var(--primary); color: white; box-shadow: 0 0 15px var(--primary); }
+        
+        .content { padding: 25px; margin-left: 65px; height: 100%; overflow-y: auto; box-sizing: border-box; }
+        h2 { color: var(--primary); font-size: 1rem; text-transform: uppercase; border-bottom: 1px solid #222; padding-bottom: 10px; margin-bottom: 20px; letter-spacing: 1px; }
+
+        .option { display: flex; justify-content: space-between; align-items: center; background: #121212; padding: 15px; border-radius: 15px; margin-bottom: 12px; border: 1px solid #1a1a1a; }
+        .option span { font-size: 0.85rem; font-weight: 500; }
+
+        /* SWITCH */
+        .switch { position: relative; width: 35px; height: 20px; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background: #333; transition: .4s; border-radius: 20px; }
+        input:checked + .slider { background: var(--primary); }
+
+        /* CONSOLE */
+        .console { background: #000; color: #00ff00; font-family: monospace; font-size: 9px; padding: 10px; margin: -5px 0 15px 0; border-radius: 8px; border-left: 2px solid var(--primary); display: none; line-height: 1.4; }
+        
+        .btn-injetar { width: 100%; padding: 15px; background: var(--primary); border: none; border-radius: 12px; color: white; font-weight: bold; margin-top: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="logo-login">@_THXZZZZ_ AUTH</div>
+        <input type="text" id="user-key" placeholder="COLE SUA KEY AQUI">
+        <button class="btn-entrar" onclick="validarAcesso()">ENTRAR NO PAINEL</button>
+    </div>
+
+    <div id="menu-screen">
+        <div class="sidebar">
+            <div id="btn-aim" class="tab-icon active" onclick="showTab('aimbot')">🎯</div>
+            <div id="btn-otm" class="tab-icon" onclick="showTab('otimizacao')">⚙️</div>
+            <div id="btn-vis" class="tab-icon" onclick="showTab('visual')">🖼️</div>
+            <div id="btn-seg" class="tab-icon" onclick="showTab('seguranca')">🛡️</div>
+            <div id="btn-inj" class="tab-icon" onclick="showTab('injecao')">⚡</div>
+        </div>
+        
+        <div class="content" id="tab-content">
+            </div>
+    </div>
+
+    <script src="auxilio.js"></script>
+</body>
+</html>
